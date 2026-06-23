@@ -1,4 +1,4 @@
-package org.skypro.javaquestion;
+package pro.sky.java.course2.examinerservice;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
